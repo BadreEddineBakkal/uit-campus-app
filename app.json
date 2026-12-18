@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "UIT Campus",
+    "slug": "uit-campus-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo_campus_kenitra.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo_campus_kenitra.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo_campus_kenitra.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/logo_campus_kenitra.png"
+    }
+  }
+}
